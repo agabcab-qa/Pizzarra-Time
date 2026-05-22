@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title class="bi bi-clock-fill">Pizzarra Time 🕒</title>
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles-loing.css">
+    </head>
+
+    <body>
+
+        <div class="background py-0">
+
+            <header class="header-full">
+                <div class="container d-flex align-items-center gap-2">
+                    <img src="img/fairy.png" alt="Logo" class="header-logo mb-1">
+                    <h1 class="mb-0 title">PizarraTime</h1>
+                </div>
+            </header>
+
+            <div class="container-fluid min-vh-100 d-flex flex-column justify-content-center align-items-center main-bg">
+
+                <div class="text-center mb-2">
+                    <p class="description">
+                        Organizá tu tiempo con estilo y color.
+                    </p>
+                </div>
+                
+                <div class="card p-4 login-card">
+                    <h3 class="text-center mb-3">Iniciar Sesión</h3>
+
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" id="email" class="form-control" placeholder="ejemplo@mail.com" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Contraseña</label>
+                            <input type="password" id="password" class="form-control" placeholder="********" required>
+                        </div>
+
+                        <span id="error_message" class="text-danger"></span>
+                        
+                        <button type="submit" class="btn w-100 mb-3" id="button">Iniciar Sesión</button>
+                        
+                    </form>
+
+                    <a href="index.html"> <button class="btn w-25 mb-3">Volver</button></a>
+                    
+                </div>
+            </div>
+
+            
+        </div>
+
+        <script src="script.js"></script> 
+    </body>
+</html>
+<!--
+ * Propósito: Presentar un formulario de inicio de sesión centrado, con un diseño limpio y el branding de la aplicación.
+ * * 1. Layout de Centrado:
+ * - La combinación clave es <div class="min-vh-100 d-flex flex-column justify-content-center align-items-center">,
+ * que asegura que la tarjeta de login esté **perfectamente centrada** en la ventana del navegador, sin importar el tamaño de la pantalla.
+ * * 2. Estructura de la Tarjeta:
+ * - La tarjeta de login utiliza <div class="card p-4 login-card">, con la clase 'login-card' imponiendo un ancho máximo (max-width: 400px) para mantener un diseño enfocado.
+ * - El fondo de la tarjeta está estilizado por CSS para que coincida con el tema.
+ * * 3. Interacción con JavaScript:
+ * - Los elementos clave para la lógica son `id="email"`, `id="password"`, `id="button"` (submit) e `id="error_message"`.
+ * - La función de verificación de credenciales en 'script.js' utiliza estos IDs para capturar datos y mostrar feedback al usuario.
+ * * 4. Branding y Header:
+ * - El encabezado superior (<header class="header-full">) repite el logo y el título, manteniendo la coherencia visual con la página de inicio.
+-->
+

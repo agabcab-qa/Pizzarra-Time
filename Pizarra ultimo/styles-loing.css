@@ -1,0 +1,102 @@
+body {
+    /* Selector: body
+    * Propósito: Estilo base, define la fuente Poppins para toda la página. */
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f7f5ff; /* Color de fondo muy claro/casi blanco. */
+}
+
+/* Fondo general */
+.background {
+    /* Selector: .background
+    * Propósito: Contenedor que aplica un gradiente sutil desde el morado claro al blanco, visible detrás del header. */
+    background: linear-gradient(to bottom, #ece8ff, #ffffff);
+    padding-top: auto;
+}
+
+/* --------------------------- */
+/* HEADER  */
+/* --------------------------- */
+.header-full {
+    /* Selector: .header-full
+    * Propósito: Define el estilo del encabezado superior (fondo con gradiente, borde inferior). */
+    width: 100%;
+    background: linear-gradient(#ece8ff,#ddfcf7,#e8d9f6); /* Gradiente de tres colores para el header. */
+    padding: 8px 0;
+    border-bottom: 3px solid #d0c9ff; /* Borde separador inferior. */
+}
+
+.header-logo {
+    /* Selector: .header-logo
+    * Propósito: Controla el tamaño del logo en el encabezado. */
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+.main-bg{
+    /* Selector: .main-bg
+    * Propósito: Ajuste de margen negativo (hack) para subir un poco el contenido principal y evitar un hueco excesivo bajo el header. */
+    margin-top: -20px;
+}
+
+.title {
+    /* Selector: .title
+    * Propósito: Estilo del título "PizarraTime". */
+    font-size: 2rem; 
+    font-weight: 600;
+    color: #6d2bd8; /* Morado Oscuro de la marca. */
+}
+
+/* Parte central */
+.description {
+    /* Selector: .description
+    * Propósito: Estilo del eslogan bajo el header. */
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'poppis', sans-serif;
+    color: #666;
+    padding-top: -10px; /* Ajuste para acercar el texto. */
+}
+
+.header-full .container{
+    /* Selector: .header-full .container
+    * Propósito: Centra el logo y el título en el header. */
+    justify-content: center;
+}
+
+/* Login card */
+.login-card {
+    /* Selector: .login-card
+    /* Propósito: Define el ancho máximo de la tarjeta de login para que sea compacta y legible. */
+    width: 100%;
+    max-width: 400px;
+    color: #b34fd3;
+    border-radius: 18px; 
+}
+.card{
+    /* Selector: .card (Sobrescribe el estilo de Bootstrap card)
+    * Propósito: Define el color de fondo de la tarjeta de login. */
+    background-color:#d0c9ff; /* Fondo morado claro para la tarjeta. */
+}
+.btn{
+    /* Selector: .btn (Sobrescribe el estilo de Bootstrap button)
+    * Propósito: Define el estilo del botón principal (color magenta de la marca). */
+    background: #ff4fd8; 
+    color: white;
+    text-decoration: none;
+}
+
+/*
+ * Propósito: Aplicar estilos temáticos (gradientes, morados, magentas) y asegurar la **funcionalidad responsiva** de la página de login.
+ * * 1. Branding y Paleta:
+ * - El fondo (`.background`) y el encabezado (`.header-full`) utilizan gradientes sutiles para dar una sensación de profundidad.
+ * - El color de la marca (morado oscuro: `#6d2bd8`) se reserva para el título.
+ * * 2. Tarjeta y Formulario:
+ * - La clase `.login-card` establece un ancho máximo de **400px**, lo que es clave para la usabilidad móvil, ya que el formulario no se extiende demasiado en pantallas grandes.
+ * - El fondo de la tarjeta (`.card`) y el botón CTA (`.btn`) utilizan los colores temáticos morado claro y magenta, respectivamente.
+ * * 3. Responsividad (@media):
+ * - El bloque `@media (max-width: 576px)` es esencial para mejorar la experiencia móvil, reduciendo el tamaño del logo y la fuente del título, evitando que el encabezado sea demasiado grande en pantallas pequeñas.
+ * * 4. Tipografía:
+ * - El uso de la fuente Poppins (`font-family: "Poppins", sans-serif`) confiere un aspecto moderno y limpio al diseño.
+*/

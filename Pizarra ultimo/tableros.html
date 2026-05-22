@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PIZARRA TIME</title>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+        <link rel="stylesheet" href="styles-tableros.css"> 
+
+        <script>
+            const loggedUser = localStorage.getItem("grupo_5_user");
+            if (!loggedUser) {
+                window.location.href = "LogIn.html"; 
+            }
+        </script>
+    </head>
+
+    <body>
+        <div id="board" class="main-layout d-flex">
+
+            <aside class="sidebar d-flex flex-column">
+
+                <h5 class="mb-4">Grupo 5</h5>
+                <div class="bg-white w-100 mb-4" style="height: 3px;"></div>
+
+                <p class="fw-bold mb-2">Navegación</p>
+
+                <button class="sidebar-card" id="mediaPilaBtn">
+                    <i class="bi bi-journal-text me-2"></i>
+                    Media Pila
+                    <i class="bi bi-chevron-down ms-auto" id="mediaPilaIcon"></i>
+                </button>
+
+                <div class="submenu" id="mediaPilaMenu" style="display: block;">
+
+                    <button class="sidebar-btn view-btn active" data-view="board">
+                        <i class="bi bi-card-list me-2"></i>
+                        Tareas (Tablero)
+                    </button>
+
+                    <button class="sidebar-btn view-btn" data-view="list">
+                        <i class="bi bi-card-checklist me-2"></i>
+                        Pendientes (Lista)
+                    </button>
+
+                </div>
+
+                <div class="mt-auto">
+                    <button class="sidebar-btn" id="logoutBtn">
+                        <i class="bi bi-box-arrow-left me-2"></i>
+                        Log Out
+                    </button>
+                </div>
+
+            </aside>
+
+            <main class="content-wrapper flex-grow-1">
+
+                <header class="header d-flex justify-content-between align-items-center py-4 px-5">
+                    <div class="title-box d-flex align-items-center gap-3">
+                        <div class="title-bar"></div>
+                        <h1>PizarraTime</h1>
+                    </div>
+                </header>
+
+                <section class="board px-5 py-4 board-view" style="display: block;">
+
+                    <div class="row g-3 d-flex flex-wrap"> 
+
+                        <div class="col-12 col-md-4 add-column-wrapper" style="flex-shrink: 0;">
+                            <div class="column add-column shadow rounded-4 p-4 d-flex justify-content-center align-items-center"
+                                style="width:260px;">
+                                <span class="add-column-btn">
+                                    <i class="bi bi-plus-lg me-2"></i>
+                                    Añadir otro Tablero
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="board px-5 py-4 list-view" style="display: none;">
+                    <h2>Lista de Pendientes</h2>
+                    <div id="pending-list-container" class="mt-4"></div>
+                </section>
+
+            </main>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,83 @@
+body {
+    /* Selector: body
+    * Propósito: Aplica el fondo a toda la página.
+    * Propiedad clave: background: linear-gradient(...); Define un **gradiente suave** de color morado claro a blanco, típico de diseños modernos. */
+    background: linear-gradient(to bottom, #f0e7ff 0%, #ffffff 100%);
+    font-family: "Arial", sans-serif;
+}
+
+/* ==================================================================== */
+/* ESTILOS DE TIPOGRAFÍA */
+/* ==================================================================== */
+
+.title {
+    /* Selector: .title (Para "PizarraTime")
+    * Propósito: Estilo llamativo para el título principal de la aplicación.
+    * Colores clave: #6d2bd8 (Morado Oscuro) */
+    font-size: 3rem;
+    font-weight: 700;
+    color: #6d2bd8;
+}
+
+.subtitle {
+    /* Selector: .subtitle
+    * Propósito: Estilo para subtítulos y frases clave.
+    * Colores clave: #e03edb (Magenta/Rosa Brillante) y utiliza una fuente 'Georgia' para un contraste sutil. */
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #e03edb;
+    font-family: Georgia;
+}
+
+.description {
+    /* Selector: .description
+    * Propósito: Estilo para el texto explicativo o de párrafo.
+    * Propiedad clave: line-height: 1.5; Mejora la **legibilidad** del texto largo. */
+    color: #666; /* Gris Suave */
+    line-height: 1.5;
+}
+
+/* ==================================================================== */
+/* ESTILOS DE BOTONES */
+/* ==================================================================== */
+
+.email-button,
+.google-button {
+    /* Selector: .email-button, .google-button
+    * Propósito: Estilos base compartidos por todos los botones (padding, bordes redondeados, fuente en negrita). */
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.email-button {
+    /* Selector: .email-button (No se usa en este HTML, pero se mantiene para la consistencia del login)
+    * Propósito: Define un botón con estilo **contorno** (outline) y colores morados. */
+    background: white;
+    border: 2px solid #b57bff;
+    color: #6a00c8;
+}
+
+.google-button {
+    /* Selector: .google-button (Para el botón "Comenzar")
+    * Propósito: Define el botón de **llamada a la acción principal** (CTA) con un fondo vibrante y texto blanco. */
+    background: #ff4fd8; /* Rosa/Magenta fuerte para el CTA. */
+    color: white;
+    text-decoration: none; /* Asegura que el enlace no tenga subrayado. */
+}
+
+/* ==================================================================== */
+/* RESUMEN ARQUITECTÓNICO DEL CSS DE INICIO */
+/* ==================================================================== */
+/*
+ * Propósito: Establecer una paleta de colores y una jerarquía tipográfica claras para la página de inicio.
+ * * 1. Paleta de Colores:
+ * - Fondo: Utiliza un gradiente suave (`linear-gradient`) del morado claro al blanco.
+ * - Colores de Marca: Se usan tonos de púrpura/morado (`#6d2bd8`) para el título y magenta (`#e03edb`, `#ff4fd8`) para los subtítulos y el botón CTA, creando un aspecto juvenil y moderno.
+ * * 2. Jerarquía Tipográfica:
+ * - Se definen estilos específicos (`.title`, `.subtitle`, `.description`) para guiar la atención del usuario a los mensajes más importantes.
+ * * 3. Botones:
+ * - Los estilos de botón están diseñados para distinguir claramente la acción principal: `.google-button` es el botón sólido y de color más fuerte, lo que lo convierte en el punto focal para la acción "Comenzar".
+*/

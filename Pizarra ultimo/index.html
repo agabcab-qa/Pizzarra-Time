@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PizarraTime</title>
+
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles-inicio.css" />
+    
+  </head>
+
+  <body>
+
+    <div class="container py-5">
+      <div class="row align-items-center">
+
+        <!-- TEXTO A LA IZQUIERDA -->
+        <div class="col-12 col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+          <h1 class="title">PizarraTime</h1>
+
+          <h2 class="subtitle">
+            Organiza tus ideas, <br />
+            proyectos y tareas con <br />
+            estilo
+          </h2>
+
+          <p class="description">
+            PizarraTime te ayuda a organizar tu vida y tus proyectos, <br />
+            dando forma a cada idea dentro de un flujo limpio, ordenado y creativo.
+          </p>
+
+          <h3 class="subtitle">Iniciar Sesión</h3>
+          <p class="description">Comienza a organizar y gestiona tu trabajo en tableros</p>
+
+          <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
+            <a href="LogIn.html"class="google-button">Comenzar</a>    
+          </div>
+
+        </div>
+
+        <!-- IMAGEN A LA DERECHA (SOLO ESTA) -->
+        <div class="col-12 col-lg-6 d-flex justify-content-center justify-content-lg-end">
+          <img 
+            src="img/fondo-inicio.png"
+            alt="Mockup"
+            class="img-fluid mockup-img"      
+          />
+        </div>
+
+      </div>
+    </div>
+
+  </body>
+</html>
+
+<!--
+ * Propósito: Crear una página de aterrizaje (Landing Page) con un diseño limpio y responsivo.
+ * * 1. Estructura Principal:
+ * - El uso de <div class="container py-5"> y <div class="row align-items-center"> asegura que el contenido 
+ * esté centrado en la página, tanto horizontal como verticalmente.
+ * * 2. Diseño Responsivo (Split-Screen):
+ * - El layout se basa en dos columnas hermanas: 
+ * - Columna de Texto: <div class="col-12 col-lg-6"> (Izquierda en escritorio).
+ * - Columna de Imagen: <div class="col-12 col-lg-6"> (Derecha en escritorio).
+ * - La regla `col-12` garantiza que las columnas se **apilen verticalmente** en dispositivos móviles 
+ * (uno encima del otro), mientras que `col-lg-6` las coloca **lado a lado** en escritorios.
+ * * 3. Alineación Adaptativa:
+ * - El texto y los botones usan `text-center` y `justify-content-center` en móvil, pero cambian a 
+ * `text-lg-start` y `justify-content-lg-start` en escritorio, siguiendo el flujo de lectura occidental.
+ * * 4. Llamada a la Acción (CTA):
+ * - El enlace principal (`google-button`) dirige al usuario directamente a la página de inicio de sesión (`LogIn.html`).
+-->

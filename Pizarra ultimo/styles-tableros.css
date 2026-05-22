@@ -1,0 +1,197 @@
+/* Estilo del cuerpo para el fondo de gradiente */
+body {
+    margin: 0;
+    font-family: "Arial Rounded MT", sans-serif;
+    background: linear-gradient(to bottom, rgb(248, 195, 224), rgb(217, 199, 243), #c8e9ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh; 
+}
+
+/* LAYOUT PRINCIPAL */
+.main-layout {
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR (MENÚ) --- */
+.sidebar {
+    width: 230px; 
+    min-height: 100vh;
+    background: #1a1625; 
+    color: white; 
+    padding: 20px;
+}
+
+.sidebar-btn {
+    background: none;
+    border: none;
+    color: #ffffff; 
+    width: 100%;
+    text-align: left;
+    padding: 8px 0;
+    padding-left: 20px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.sidebar-btn:hover, .sidebar-btn.active {
+    color: #c9bafd; 
+    transform: translateX(4px);
+}
+
+.sidebar-card {
+    background: #e7e2ff; 
+    color: #1a1625; 
+    padding: 15px 20px;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    width: 100%;
+    cursor: pointer; 
+    transition: 0.2s ease-in-out;
+    margin-bottom: 5px; 
+    border: none;
+}
+
+.sidebar-card:hover {
+    transform: scale(1.02);
+    background: #d8d1ff;
+}
+
+.submenu {
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+.sidebar-card.open #mediaPilaIcon {
+    transform: rotate(180deg);
+}
+
+/* --- ESTILOS DEL TABLERO --- */
+
+.header {
+    background-color: rgb(229, 182, 243);
+}
+
+.title-bar {
+    width: 4px;
+    height: 40px;
+    background: black;
+}
+
+.board .row {
+    flex-wrap: wrap !important; 
+    overflow-x: hidden; 
+    padding-bottom: 10px;
+}
+
+.column {
+    background: white;
+    min-height: 250px;
+}
+
+.column.add-column {
+    background: rgba(255, 255, 255, 0.4) !important; 
+    backdrop-filter: blur(2px); 
+    border: 2px dashed rgba(0, 0, 0, 0.5); 
+    border-radius: 16px !important; 
+    box-shadow: none !important; 
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.column.add-column:hover {
+    background: rgba(255, 255, 255, 0.6) !important; 
+}
+
+.add-column-btn {
+    color: #1a1625; 
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.column-header {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.purple { background: #FF00FF; color: white; } 
+
+
+/* --- ESTILOS DE TAREAS --- */
+
+.task-container {
+    min-height: 100px; 
+}
+
+.task-card {
+    background: white;
+    min-height: initial;
+    border-radius: 18px;
+    
+    /* Relleno ajustado */
+    padding-top: 45px !important; 
+    padding-bottom: 15px !important; 
+    
+    cursor: grab; 
+    position: relative; 
+}
+
+/* ------------------------------------------- */
+/* AJUSTE DE TAMAÑO PARA FECHAS */
+/* ------------------------------------------- */
+.task-card .card-sub {
+    /* Mantiene el tamaño de la descripción estándar (más grande) */
+    font-size: 1rem; 
+}
+
+.task-card .date-box small {
+    /* Reduce la fuente de la fecha para que sea más pequeña que la descripción */
+    font-size: 0.75rem; 
+    opacity: 0.85; 
+    font-weight: 500;
+}
+
+.card-purple { background: rgb(167, 124, 233); color: white; }
+
+
+/* --- ESTILOS DE LA LISTA DE PENDIENTES Y URGENCIAS --- */
+
+.list-item {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.urgency-toggle-btn {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-left: 15px;
+    flex-shrink: 0;
+    border: 1px solid transparent; 
+    cursor: pointer;
+}
+
+.urgent {
+    background-color: #fcebeb !important; 
+    color: #e53935 !important; 
+    border-color: #e53935 !important;
+}
+
+.not-urgent {
+    background-color: #ebf5fa !important; 
+    color: #1e88e5 !important; 
+    border-color: #1e88e5 !important;
+}
